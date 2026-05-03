@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grand Egyptian Museum</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .hidden { display: none; }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Grand Egyptian Museum</h1>
+
+    <div>
+        <button onclick="setTheme('light')">Light Theme</button>
+        <button onclick="setTheme('dark')">Dark Theme</button>
+    </div>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#history">History</a>
+    <a href="#collections">Collections</a>
+    <a href="#media">Media</a>
+    <a href="#stats">Stats</a>
+</nav>
+
+
+<section class="hero">
+    <h2>Grand Egyptian Museum</h2>
+    <p>The world's largest archaeological museum dedicated to one civilization.</p>
+</section>
+
+
+<section id="about">
+    <h2>About the Museum</h2>
+    <p>
+        The Grand Egyptian Museum is one of the most important cultural landmarks in Egypt,
+        located near the Pyramids of Giza.
+    </p>
+</section>
+
+
+<section id="history">
+    <h2>Historical Background</h2>
+
+    <p>
+        The Grand Egyptian Museum project was launched to preserve and display Egypt's rich ancient heritage.
+    </p>
+
+    <p>
+        It was designed to become the largest museum in the world dedicated to ancient Egyptian civilization.
+    </p>
+
+    <p>
+        The museum includes thousands of artifacts, including treasures of King Tutankhamun.
+    </p>
+</section>
+
+
+<section id="collections">
+    <h2>Collections</h2>
+
+    <div class="grid">
+        <div>Tutankhamun Treasures</div>
+        <div>Royal Statues</div>
+        <div>Mummies</div>
+        <div>Ancient Manuscripts</div>
+    </div>
+</section>
+
+
+<section>
+   <iframe 
+    src="https://www.google.com/maps?q=Grand+Egyptian+Museum&output=embed"
+    width="100%"
+    height="400"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy">
+   </iframe>
+</section>
+
+
+<section id="media" class="gallery">
+    <h2>Media Gallery</h2>
+
+ <a href="the-grand-egyptian-museum-heneghan-peng-architects_7.jpg" target="_blank">
+    <img src="the-grand-egyptian-museum-heneghan-peng-architects_7.jpg" onclick="openImage(this.src)">
+ </a>
+
+ <a href="the-grand-egyptian-museum-heneghan-peng-architects_1.jpg" target="_blank">
+    <img src="the-grand-egyptian-museum-heneghan-peng-architects_1.jpg" onclick="openImage(this.src)">
+ </a>
+
+ <a href="the-grand-egyptian-museum-heneghan-peng-architects_13.jpg" target="_blank">
+    <img src="the-grand-egyptian-museum-heneghan-peng-architects_13.jpg" onclick="openImage(this.src)">
+ </a>
+ 
+<a href="the-grand-egyptian-museum-heneghan-peng-architects_4.jpg" target="_blank">
+    <img src="the-grand-egyptian-museum-heneghan-peng-architects_4.jpg" onclick="openImage(this.src)">
+</a>
+
+<a href="the-grand-egyptian-museum-heneghan-peng-architects_3.jpg" target="_blank">
+	<img src="the-grand-egyptian-museum-heneghan-peng-architects_3.jpg" onclick="openImage(this.src)">
+ </a>
+
+</section>
+
+<div id="popup" onclick="closeImage()">
+    <img id="popup-img">
+</div>
+
+
+<section>
+ <h2>Video</h2>
+    <video width="600" controls>
+        <source src="The Grand Egyptian Museum _ A Journey Through Ancient Egypt_1080p.mp4">
+    </video>
+</section>
+
+
+<section id="stats">
+    <h2>Statistics</h2>
+
+    <table border="1">
+        <tr>
+            <th>Artifacts</th>
+            <th>Visitors</th>
+            <th>Area</th>
+        </tr>
+        <tr>
+            <td>100,000+</td>
+            <td>Millions</td>
+            <td>500,000 m²</td>
+        </tr>
+    </table>
+</section>
+
+
+<footer>
+    <p>© 2026 Grand Egyptian Museum </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
